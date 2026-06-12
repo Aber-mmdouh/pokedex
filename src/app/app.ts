@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Pockemon } from "../pokemon/pockemon";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ Pockemon],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
